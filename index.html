@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BrainZap - Lightning Fast Quiz Challenges</title>
+  <meta name="description" content="Test your knowledge with BrainZap's 22-second quiz challenges. World flags, sports, geography, and more!">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  
+  <!-- Hero Section -->
+  <header class="hero">
+    <div class="container">
+      <div class="logo-container">
+        <svg class="logo-svg" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <polygon points="100,8 182,52 182,148 100,192 18,148 18,52" stroke="url(#grad-border)" stroke-width="6" fill="none"/>
+          <path d="M115 28 L68 105 L96 105 L80 175 L138 88 L106 88 Z" fill="url(#grad-bolt)"/>
+          <defs>
+            <linearGradient id="grad-border" x1="0" y1="0" x2="200" y2="200" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#ff4d6d"/>
+              <stop offset="100%" stop-color="#9b5de5"/>
+            </linearGradient>
+            <linearGradient id="grad-bolt" x1="100" y1="28" x2="100" y2="175" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#fff"/>
+              <stop offset="100%" stop-color="#ff4d6d"/>
+            </linearGradient>
+          </defs>
+        </svg>
+        <h1 class="logo-text">BrainZap</h1>
+      </div>
+      <p class="tagline">Lightning Fast Quiz Challenges</p>
+      <p class="description">Test your knowledge in 22 seconds. Daily quizzes across world flags, sports, geography, and more!</p>
+      
+      <div class="social-links">
+        <a href="https://instagram.com/brainzap.quiz" target="_blank" class="social-btn instagram">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+          </svg>
+          Instagram
+        </a>
+        <a href="https://youtube.com/@BrainZapQuiz" target="_blank" class="social-btn youtube">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+          </svg>
+          YouTube
+        </a>
+        <a href="https://tiktok.com/@brainzap.quiz" target="_blank" class="social-btn tiktok">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/>
+          </svg>
+          TikTok
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Stats Section -->
+  <section class="stats">
+    <div class="container">
+      <div class="stat-card">
+        <div class="stat-number">500+</div>
+        <div class="stat-label">Quiz Questions</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-number">22s</div>
+        <div class="stat-label">Per Challenge</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-number">10+</div>
+        <div class="stat-label">Categories</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Categories Section -->
+  <section class="categories">
+    <div class="container">
+      <h2 class="section-title">Quiz Categories</h2>
+      <div class="category-grid">
+        <div class="category-card" data-category="World Flags">
+          <div class="category-icon">🌍</div>
+          <h3>World Flags</h3>
+          <p>Test your knowledge of flags from around the globe</p>
+        </div>
+        <div class="category-card" data-category="Sports">
+          <div class="category-icon">⚽</div>
+          <h3>Sports</h3>
+          <p>From football to Olympics, prove you're a sports expert</p>
+        </div>
+        <div class="category-card" data-category="Geography">
+          <div class="category-icon">🗺️</div>
+          <h3>Geography</h3>
+          <p>Mountains, rivers, cities - how well do you know Earth?</p>
+        </div>
+        <div class="category-card" data-category="Animals">
+          <div class="category-icon">🦁</div>
+          <h3>Animals</h3>
+          <p>Wildlife facts that will blow your mind</p>
+        </div>
+        <div class="category-card" data-category="Food">
+          <div class="category-icon">🍕</div>
+          <h3>Food & Cuisine</h3>
+          <p>Delicious trivia from kitchens worldwide</p>
+        </div>
+        <div class="category-card" data-category="History">
+          <div class="category-icon">📜</div>
+          <h3>History</h3>
+          <p>Journey through time with historical challenges</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="cta-section">
+    <div class="container">
+      <div class="cta-content">
+        <h2 class="cta-title">Ready for Your Daily Brain Challenge?</h2>
+        <p class="cta-description">Follow us on social media for daily quiz challenges!</p>
+        <div class="cta-buttons">
+          <a href="https://instagram.com/brainzap.quiz" target="_blank" class="cta-btn primary">Follow on Instagram</a>
+          <a href="https://youtube.com/@BrainZapQuiz" target="_blank" class="cta-btn secondary">Subscribe on YouTube</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="about">
+    <div class="container">
+      <h2 class="section-title">About BrainZap</h2>
+      <div class="about-content">
+        <div class="about-text">
+          <p>Welcome to <strong>BrainZap</strong> – your daily dose of lightning-fast knowledge challenges! ⚡</p>
+          <p>We believe learning should be quick, fun, and addictive. That's why every BrainZap quiz is designed to test your brain in just 22 seconds. Whether you're a geography guru, a sports fanatic, or a curious learner, we've got questions that'll make you think!</p>
+          <p>Our mission is simple: <em>Make learning irresistible, one zap at a time.</em></p>
+          
+          <div class="features">
+            <div class="feature-item">
+              <span class="feature-icon">⚡</span>
+              <span>22-second format</span>
+            </div>
+            <div class="feature-item">
+              <span class="feature-icon">🎯</span>
+              <span>Multiple categories</span>
+            </div>
+            <div class="feature-item">
+              <span class="feature-icon">🎨</span>
+              <span>Vibrant visuals</span>
+            </div>
+            <div class="feature-item">
+              <span class="feature-icon">📱</span>
+              <span>Mobile-first design</span>
+            </div>
+            <div class="feature-item">
+              <span class="feature-icon">🧠</span>
+              <span>Educational facts</span>
+            </div>
+            <div class="feature-item">
+              <span class="feature-icon">🌍</span>
+              <span>Global topics</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-logo">
+          <svg class="logo-svg-small" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <polygon points="100,8 182,52 182,148 100,192 18,148 18,52" stroke="url(#grad-border-footer)" stroke-width="6" fill="none"/>
+            <path d="M115 28 L68 105 L96 105 L80 175 L138 88 L106 88 Z" fill="url(#grad-bolt-footer)"/>
+            <defs>
+              <linearGradient id="grad-border-footer" x1="0" y1="0" x2="200" y2="200" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#ff4d6d"/>
+                <stop offset="100%" stop-color="#9b5de5"/>
+              </linearGradient>
+              <linearGradient id="grad-bolt-footer" x1="100" y1="28" x2="100" y2="175" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#fff"/>
+                <stop offset="100%" stop-color="#ff4d6d"/>
+              </linearGradient>
+            </defs>
+          </svg>
+          <span>BrainZap</span>
+        </div>
+        
+        <div class="footer-links">
+          <a href="https://instagram.com/brainzap.quiz" target="_blank">Instagram</a>
+          <a href="https://youtube.com/@BrainZapQuiz" target="_blank">YouTube</a>
+          <a href="https://tiktok.com/@brainzap.quiz" target="_blank">TikTok</a>
+        </div>
+        
+        <div class="footer-bottom">
+          <p>&copy; 2026 BrainZap. All rights reserved.</p>
+          <p class="footer-tagline">Lightning Fast Quiz Challenges ⚡</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
